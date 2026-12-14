@@ -1,1 +1,2 @@
-vital987/chrome-novnc:latest
+yisier1/npc:v0.26.41
+yisier1/nps:v0.26.41

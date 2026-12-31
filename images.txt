@@ -1,3 +1,4 @@
 ghcr.io/scjtqs2/mtlogin:edge
 yisier1/npc:v0.26.41
 yisier1/nps:v0.26.41
+linuxserver/qbittorrent:5.1.2
